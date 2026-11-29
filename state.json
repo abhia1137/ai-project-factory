@@ -41,7 +41,16 @@
     "ai-career-roadmap-generator",
     "ai-portfolio-project-recommender"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-freelancer-proposal-generator",
+    "name": "AI freelancer proposal generator",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-freelancer-proposal-generator",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-11-29T17:29:48.623Z",
+    "lastRunAt": "2026-11-29T17:29:48.785Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
