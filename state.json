@@ -42,7 +42,16 @@
     "ai-portfolio-project-recommender",
     "ai-freelancer-proposal-generator"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-upwork-toptal-proposal-assistant",
+    "name": "AI upwork/Toptal proposal assistant",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-upwork-toptal-proposal-assistant",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-04T17:47:33.557Z",
+    "lastRunAt": "2026-12-04T17:47:33.809Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
