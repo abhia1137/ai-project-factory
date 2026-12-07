@@ -40,18 +40,10 @@
     "ai-skill-gap-analyzer",
     "ai-career-roadmap-generator",
     "ai-portfolio-project-recommender",
-    "ai-freelancer-proposal-generator"
+    "ai-freelancer-proposal-generator",
+    "ai-upwork-toptal-proposal-assistant"
   ],
-  "active": {
-    "slug": "ai-upwork-toptal-proposal-assistant",
-    "name": "AI upwork/Toptal proposal assistant",
-    "category": "Job, Career, HR",
-    "repo": "abhia1137/ai-upwork-toptal-proposal-assistant",
-    "day": 4,
-    "totalCommits": 0,
-    "startedAt": "2026-12-04T17:47:33.557Z",
-    "lastRunAt": "2026-12-06T17:42:54.396Z"
-  },
+  "active": null,
   "history": [
     {
       "slug": "ai-resume-optimizer",
@@ -492,6 +484,17 @@
       "startedAt": "2026-11-29T17:29:48.623Z",
       "lastRunAt": "2026-12-02T06:39:29.386Z",
       "completedAt": "2026-12-03T11:04:27.685Z"
+    },
+    {
+      "slug": "ai-upwork-toptal-proposal-assistant",
+      "name": "AI upwork/Toptal proposal assistant",
+      "category": "Job, Career, HR",
+      "repo": "abhia1137/ai-upwork-toptal-proposal-assistant",
+      "day": 4,
+      "totalCommits": 0,
+      "startedAt": "2026-12-04T17:47:33.557Z",
+      "lastRunAt": "2026-12-06T17:42:54.396Z",
+      "completedAt": "2026-12-07T22:37:36.777Z"
     }
   ]
 }
