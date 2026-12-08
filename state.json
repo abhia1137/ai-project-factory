@@ -43,7 +43,16 @@
     "ai-freelancer-proposal-generator",
     "ai-upwork-toptal-proposal-assistant"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-job-alert-summarizer",
+    "name": "AI job alert summarizer",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-job-alert-summarizer",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-08T21:12:50.681Z",
+    "lastRunAt": "2026-12-08T21:12:50.829Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
