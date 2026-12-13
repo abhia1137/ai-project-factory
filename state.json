@@ -44,7 +44,16 @@
     "ai-upwork-toptal-proposal-assistant",
     "ai-job-alert-summarizer"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-interview-feedback-analyzer",
+    "name": "AI interview feedback analyzer",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-interview-feedback-analyzer",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-13T00:59:04.265Z",
+    "lastRunAt": "2026-12-13T00:59:04.499Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
