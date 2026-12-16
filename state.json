@@ -45,7 +45,16 @@
     "ai-job-alert-summarizer",
     "ai-interview-feedback-analyzer"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-technical-round-preparation-bot",
+    "name": "AI technical round preparation bot",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-technical-round-preparation-bot",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-16T19:21:16.103Z",
+    "lastRunAt": "2026-12-16T19:21:16.360Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
