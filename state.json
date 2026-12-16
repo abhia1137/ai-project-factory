@@ -42,18 +42,10 @@
     "ai-portfolio-project-recommender",
     "ai-freelancer-proposal-generator",
     "ai-upwork-toptal-proposal-assistant",
-    "ai-job-alert-summarizer"
+    "ai-job-alert-summarizer",
+    "ai-interview-feedback-analyzer"
   ],
-  "active": {
-    "slug": "ai-interview-feedback-analyzer",
-    "name": "AI interview feedback analyzer",
-    "category": "Job, Career, HR",
-    "repo": "abhia1137/ai-interview-feedback-analyzer",
-    "day": 4,
-    "totalCommits": 0,
-    "startedAt": "2026-12-13T00:59:04.265Z",
-    "lastRunAt": "2026-12-15T06:19:19.066Z"
-  },
+  "active": null,
   "history": [
     {
       "slug": "ai-resume-optimizer",
@@ -516,6 +508,17 @@
       "startedAt": "2026-12-08T21:12:50.681Z",
       "lastRunAt": "2026-12-11T02:24:51.685Z",
       "completedAt": "2026-12-12T02:16:27.841Z"
+    },
+    {
+      "slug": "ai-interview-feedback-analyzer",
+      "name": "AI interview feedback analyzer",
+      "category": "Job, Career, HR",
+      "repo": "abhia1137/ai-interview-feedback-analyzer",
+      "day": 4,
+      "totalCommits": 0,
+      "startedAt": "2026-12-13T00:59:04.265Z",
+      "lastRunAt": "2026-12-15T06:19:19.066Z",
+      "completedAt": "2026-12-16T04:11:58.524Z"
     }
   ]
 }
