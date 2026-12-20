@@ -46,7 +46,16 @@
     "ai-interview-feedback-analyzer",
     "ai-technical-round-preparation-bot"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-github-profile-analyzer",
+    "name": "AI gitHub profile analyzer",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-github-profile-analyzer",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-20T15:07:47.599Z",
+    "lastRunAt": "2026-12-20T15:07:47.838Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
