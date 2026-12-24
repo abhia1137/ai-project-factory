@@ -47,7 +47,16 @@
     "ai-technical-round-preparation-bot",
     "ai-github-profile-analyzer"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-resume-bullet-point-improver",
+    "name": "AI resume bullet point improver",
+    "category": "Job, Career, HR",
+    "repo": "abhia1137/ai-resume-bullet-point-improver",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-24T16:12:49.340Z",
+    "lastRunAt": "2026-12-24T16:12:49.574Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
