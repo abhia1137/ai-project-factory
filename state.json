@@ -48,7 +48,16 @@
     "ai-github-profile-analyzer",
     "ai-resume-bullet-point-improver"
   ],
-  "active": null,
+  "active": {
+    "slug": "ai-business-idea-validator",
+    "name": "AI business idea validator",
+    "category": "Business and Consultancy",
+    "repo": "abhia1137/ai-business-idea-validator",
+    "day": 2,
+    "totalCommits": 0,
+    "startedAt": "2026-12-28T19:53:00.385Z",
+    "lastRunAt": "2026-12-28T19:53:00.561Z"
+  },
   "history": [
     {
       "slug": "ai-resume-optimizer",
