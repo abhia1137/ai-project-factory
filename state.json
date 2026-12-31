@@ -46,18 +46,10 @@
     "ai-interview-feedback-analyzer",
     "ai-technical-round-preparation-bot",
     "ai-github-profile-analyzer",
-    "ai-resume-bullet-point-improver"
+    "ai-resume-bullet-point-improver",
+    "ai-business-idea-validator"
   ],
-  "active": {
-    "slug": "ai-business-idea-validator",
-    "name": "AI business idea validator",
-    "category": "Business and Consultancy",
-    "repo": "abhia1137/ai-business-idea-validator",
-    "day": 4,
-    "totalCommits": 0,
-    "startedAt": "2026-12-28T19:53:00.385Z",
-    "lastRunAt": "2026-12-30T19:45:22.647Z"
-  },
+  "active": null,
   "history": [
     {
       "slug": "ai-resume-optimizer",
@@ -564,6 +556,17 @@
       "startedAt": "2026-12-24T16:12:49.340Z",
       "lastRunAt": "2026-12-26T15:34:44.548Z",
       "completedAt": "2026-12-27T15:56:57.127Z"
+    },
+    {
+      "slug": "ai-business-idea-validator",
+      "name": "AI business idea validator",
+      "category": "Business and Consultancy",
+      "repo": "abhia1137/ai-business-idea-validator",
+      "day": 4,
+      "totalCommits": 0,
+      "startedAt": "2026-12-28T19:53:00.385Z",
+      "lastRunAt": "2026-12-30T19:45:22.647Z",
+      "completedAt": "2026-12-31T17:01:18.628Z"
     }
   ]
 }
